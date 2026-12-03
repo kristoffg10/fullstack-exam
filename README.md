@@ -17,17 +17,17 @@ docker compose up -d
 
 # 2) Backend env (matches docker-compose defaults)
 cp backend/backend/.env.example backend/backend/.env
-cp frontend/frontend/.env.example frontend/frontend/.env
+cp frontend/.env.example frontend/.env
 
 # 3) Install
 cd backend/backend && npm install
-cd ../../frontend/frontend && npm install
+cd ../../frontend && npm install
 
 # 4) Run
 # terminal 1
 cd backend/backend && npm run start:dev
 # terminal 2
-cd frontend/frontend && npm run dev
+cd frontend && npm run dev
 ```
 
 - UI: http://localhost:5173/login  
@@ -59,7 +59,7 @@ cd backend/backend && npm test
 ## Project layout
 
 - `backend/backend` — NestJS API (auth, admins, employees)
-- `frontend/frontend` — React + Vite UI
+- `frontend` — React + Vite UI
 - `docker-compose.yml` — MySQL 8 for local/grader use
 
 ## Notes
